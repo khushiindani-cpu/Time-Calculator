@@ -1,0 +1,6 @@
+{
+  "name": "Time Calculator",
+  "description": "An elegant, comprehensive time calculation tool for duration computing, adding/subtracting durations, and timesheet tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
